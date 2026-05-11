@@ -1,0 +1,19 @@
+# Global code owners for staff monorepo
+# See https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Root and configuration files
+*.md @narottamdattatrey
+*.json @narottamdattatrey
+*.yml @narottamdattatrey
+*.yaml @narottamdattatrey
+
+# API app
+/apps/api/ @narottamdattatrey
+
+# Web app
+/apps/web/ @narottamdattatrey
+
+# Infrastructure and devops
+/.github/ @narottamdattatrey
+/.turbo/ @narottamdattatrey
+turbo.json @narottamdattatrey
